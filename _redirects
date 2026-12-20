@@ -1,5 +1,1 @@
-/about          /about.html     200
-/contact        /contact.html   200
-/privacy        /privacy.html   200
-/terms          /terms.html     200
-/*              /404.html       404
+# Clean URLs and missing paths use the native Cloudflare Pages static handler.
